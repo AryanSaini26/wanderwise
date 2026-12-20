@@ -27,7 +27,7 @@ export default function App() {
     // 2. The "Try" block: where we put code that might fail (e.g., if the server is off).
     try {
       // 'await' pauses the function until the server responds. 
-      const res = await fetch("http://localhost:3000/health");
+      const res = await fetch("/health");
 
       // 'res.ok' is true if the status code is 200-299. 
       // If it's 404 or 500, we manually "throw" an error to jump to the 'catch' block.
