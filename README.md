@@ -25,9 +25,12 @@ Open http://localhost:5173 and select **Check API**. Vite proxies the health req
 ```bash
 curl http://localhost:5173/health
 curl http://localhost:5173/api/version
-cd web
+cd api
+npm run typecheck
+npm test
+cd ../web
 npm run build
 npm run lint
 ```
 
-These commands were checked locally against the development servers; the project is an early prototype without a comprehensive automated test suite.
+The API suite checks two real HTTP endpoint responses on an ephemeral local server. Frontend build and lint checks run separately. The project remains an early prototype without a comprehensive end-to-end test suite.
